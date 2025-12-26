@@ -1,0 +1,234 @@
+*{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+#minicircle{
+    /* transition: all cubic-bezier(0.19, 1, 0.22, 1)0.9s;
+    width: 50px;
+    height: 50px;
+    position:absolute;
+    z-index: 99999;
+    border-radius: 50%;
+    background-color: #fff; */
+}
+#main{
+    width: 100%;
+    height: auto;
+    background-color: black;
+}
+#hero{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    color:white;position: relative;
+}
+#nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 40px; 
+    color: white;
+}
+#nav a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+#heading{
+    margin-top: 90px;
+}
+#heading .bounding{
+    opacity: .6;
+    line-height: 1;
+    font-size: 4.5vw;
+    text-transform: uppercase;
+    font-weight: 900;
+    margin-left: 30px;
+}
+.bounding{
+    width: fit-content;
+    /* background-color: red; */
+    overflow: hidden;
+}
+.bounding .boundingelem{
+    transform: translateY(100%);
+}
+#heading .Secondh1{
+    margin-left: 230px;
+}
+.blocktext{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    width: fit-content;
+    opacity: .7;
+    margin-left: 165px;
+
+}
+.blocktext h5{
+    text-transform: uppercase;
+    font-size: 15px;
+    text-align: right;
+}
+#ChotiHeadings{
+    padding-right:30px ;
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+#ChotiHeadings h5{
+    text-transform: uppercase;
+    margin-top: .5vw;
+    font-size: 1vw;
+    text-align: right;
+}
+
+#herofooter{
+    width: 100%;
+    position: absolute;
+    bottom: 3%;
+    padding:0 2vw ;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#herofooter a{
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+#herofooter #iconset{
+    display: flex;
+}
+#herofooter .circle{
+    color: #888;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#second{
+    color: white;
+    padding-right: 10vw;
+    padding-top:200px ;
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+}
+.elem{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    border-top: 1px solid #888;
+    padding-right: 0;
+    padding: 3.5vw 3vw;
+}
+.elem h1{
+    /* border-top: 1px solid #888; */
+    text-transform: uppercase;
+    font-size: 4vw;
+    opacity: .7;
+}
+.elemlast{
+    border-bottom: 1px solid #888;
+}
+.elem img{
+    /* display: none; */
+    opacity: 0;
+    height: 180px;
+    width: 150px;
+    position: absolute;
+    z-index: 999;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}
+
+#about{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    color:white  ;
+    padding: 10vw 5vw;
+    padding-left: 30vw;
+    width: 100%;
+    background-color: black;
+}
+#about img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-size: cover;
+}
+#Textabout{
+    width: 25rem;
+    opacity: .8;
+}
+#Textabout h5{
+    text-transform: uppercase;
+    opacity: .6;
+    margin-bottom: 10px;
+}
+#Textabout p{
+    line-height:1 ;
+    margin-bottom: 30px;
+}
+#Textabout a{
+    padding: 12px 22px;
+    border: 1px solid white;
+    border-radius: 100px;
+    color: white;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+
+#subscribe{
+    color:white ;
+    padding: 20px 30px;
+    background-color: black;
+}
+#subscribe h5{
+    text-transform: uppercase;
+    opacity: .6;
+}
+#subscribe h3{
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+#footer{
+    color: white;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 90px 30px;
+}
+#footer a{
+    color :white;
+    text-decoration: none;
+    font-size:14px ;
+    font-weight: 600px;
+    text-transform: uppercase;
+}
+#footerleft{
+    display: flex;
+    gap: 20px;
+}
+#footerright{
+    display: flex;
+    gap: 30px;
+}
