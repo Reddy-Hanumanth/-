@@ -50,7 +50,7 @@ function circlechaptakaro(){
         // var xdiff = detailes.clientX - xprev;  //we defining dairectlly on scaling part
         xprev = details.clientX;
         // var ydiff = detailes.clientY - yprev;    //we defining dairectlly on scaling part
-        yprev = detailes.clientY;
+        yprev = details.clientY;
 
         xscale = gsap.utils.clamp(.8,12, details.clientX - xprev) // insted of giving variable we using dairectly
         yscale = gsap.utils.clamp(.8,12, details.clientY - yprev) // gsap.utils.clamp() is a utility function that restricts a number to be within a specific range.
